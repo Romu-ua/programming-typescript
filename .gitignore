@@ -1,0 +1,107 @@
+.vscode
+# ----------------------------
+# 基本: Node / TypeScript
+# ----------------------------
+node_modules/
+dist/
+build/
+out/
+lib/
+tmp/
+temp/
+*.tsbuildinfo
+
+# ----------------------------
+# ログ / 生成物
+# ----------------------------
+logs/
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# ----------------------------
+# キャッシュ
+# ----------------------------
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.prettier-cache
+.turbo/
+.ts-node/
+coverage/
+.nyc_output/
+
+# ----------------------------
+# 環境変数ファイル
+# 例だけはコミットしたいので .env.example は除外解除
+# ----------------------------
+.env
+.env.*
+!.env.example
+
+# ----------------------------
+# エディタ / OS
+# ----------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+
+# ----------------------------
+# テストツール
+# ----------------------------
+.vscode-test/
+cypress/videos/
+cypress/screenshots/
+playwright-report/
+test-results/
+
+# ----------------------------
+# 任意: フレームワークごとの生成物
+# 必要なものだけコメント解除して使ってください
+# ----------------------------
+
+# --- Next.js ---
+#.next/
+#.next/cache/
+
+# --- Vite ---
+# 注意: Vite は基本 .vite はプロジェクトルート直下には作られませんが、環境によって生成されることがあります
+#.vite/
+
+# --- Nuxt ---
+#.nuxt/
+
+# --- SvelteKit ---
+#.svelte-kit/
+
+# --- Storybook ---
+#storybook-static/
+#.storybook-out/
+#out/
+
+# ----------------------------
+# 任意: データベース/ORM など
+# ----------------------------
+
+# Prisma SQLite などのローカル DB
+#prisma/*.db
+#*.sqlite
+#*.db-shm
+#*.db-wal
+
+# ----------------------------
+# 任意: パッケージマネージャのアーティファクト
+# （lock ファイルは通常コミットするので ignore しません）
+# ----------------------------
+# .yarn/
+# .pnp.cjs
+# .pnp.loader.mjs
